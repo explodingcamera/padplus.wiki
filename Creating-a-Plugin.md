@@ -5,8 +5,7 @@ Now, create a new file, `index.js`.
 This file acts as the config file for your project.
 Example for your index.js:
 
-``
-const pkg = require('./package.json');
+``` const pkg = require('./package.json');
 
 module.exports = {
 
@@ -30,7 +29,7 @@ module.exports = {
   ],*/
 };
 
-``
+```
 
 More Infos:
 * modifyHtml
