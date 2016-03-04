@@ -1,9 +1,10 @@
 ##General Infos
-* Installing PadPlus
+* [Installing PadPlus](https://github.com/explodingcamera/padplus/wiki/Installing-PadPlus)
 * Installing Plugins
 * Updating Plugins
 
 ##Creating a Plugin
+* [Introduction](https://github.com/explodingcamera/padplus/wiki/Creating-a-Plugin)
 * modifyHtml
 * clientJS
   * PadPlus frontend API
