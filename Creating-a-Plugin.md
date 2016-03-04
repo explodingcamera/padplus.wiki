@@ -5,7 +5,8 @@ Now, create a new file, `index.js`.
 This file acts as the config file for your project.
 Example for your index.js:
 
-```const pkg = require('./package.json');
+``````javascript
+const pkg = require('./package.json');
 
 module.exports = {
 
@@ -28,7 +29,6 @@ module.exports = {
     __dirname + '/resources/icon.png',
   ],*/
 };
-
 ```
 
 More Infos:
