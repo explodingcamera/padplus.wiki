@@ -4,6 +4,12 @@
 * Updating Plugins
 
 ##Creating a Plugin
-
+* modifyHtml
+* clientJS
+  * PadPlus frontend API
+* Publishing your Plugin
+  * NPM
+  * Github
+  * Private Distribution
 
 ##Creating Themes
