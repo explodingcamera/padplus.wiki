@@ -1,6 +1,6 @@
 ##General Infos
 * [Installing PadPlus](https://github.com/explodingcamera/padplus/wiki/Installing-PadPlus)
-* Installing Plugins
+* [Installing Plugins](https://github.com/explodingcamera/padplus/wiki/Installing-Plugins)
 * Updating Plugins
 
 ##Creating a Plugin
