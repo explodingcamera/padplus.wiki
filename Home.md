@@ -1,3 +1,3 @@
 Welcome to the padplus wiki!
 
-PadPlus is not Ready yet!
+Choose what you want to know more about on the right!
