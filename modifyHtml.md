@@ -8,3 +8,6 @@ module.exports = function ($, config) {
   return $;
 };
 ```
+
+If you're done, you need to export $ so other plugins can modify the html too.
+Please don't use this to add <script>'s and <link>'s, there are clientJS and resources for that.
