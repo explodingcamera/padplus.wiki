@@ -14,3 +14,4 @@
   * Private Distribution
 
 ##Creating Themes
+* [Introduction](https://github.com/explodingcamera/padplus/wiki/Introduction-(Themes))
