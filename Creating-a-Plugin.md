@@ -23,21 +23,5 @@ module.exports = {
     name: '',
     version: pkg.version,
   },
-
-  //This will also be added soonTM!
-  /*resources: [
-    __dirname + '/resources/icon.png',
-  ],*/
 };
 ```
-
-More Infos:
-* modifyHtml
-* clientJS
-  * PadPlus frontend API
-* Publishing your Plugin
-  * NPM
-  * Github
-  * Private Distribution
-
-* [Example Plugin](https://github.com/explodingcamera/padplus-plugin-musiqplus)
