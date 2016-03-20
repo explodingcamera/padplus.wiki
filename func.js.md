@@ -2,8 +2,6 @@ PadPlus uses [cheerio](https://github.com/cheeriojs/cheerio) to generate html.
 Your func file needs to export a function that takes two arguments:
 
 ``````javascript
-const cheerio = require('cheerio');
-
 module.exports = function (args) {
   var $ = args.$;
   var config = args.config;
