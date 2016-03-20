@@ -3,7 +3,7 @@ PadPlus already includes hbsfy and browserifycss, so you can just `require('some
 To define global variables, use `global` instead of `window`.
 
 Currently, the official API is the only thing you can use to interact with the client code, but we plan to add more functions and MP as global Variable so you can do something like this:
-`` javascript
+``````javascript
 var originalMethod = MP.foo;
 var bar = function(){
     //add your custom code
@@ -11,4 +11,4 @@ var bar = function(){
 };
 
 MP.foo = bar;//assign your custom method over the original.
-``
+```
