@@ -11,8 +11,8 @@ const pkg = require('./package.json');
 module.exports = {
 
   //Gets passed $ and the padplus.config.json. $ documentation: https://github.com/cheeriojs/cheerio
-  //The exported Function MUST return $ after it has been modified!
-  modifyHtml: require('./modifyHtml'),
+  //The exported Function MUST return a object that includes $ and config after they have been modified!
+  func: require('./modifyHtml'),
 
   //Entry point for Browserify
   //Included transforms: browserify-css, hbsfy
