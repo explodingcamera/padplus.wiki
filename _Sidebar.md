@@ -1,7 +1,7 @@
 ##General Infos
 * [Installing PadPlus](https://github.com/explodingcamera/padplus/wiki/Installing-PadPlus)
 * [Installing Plugins](https://github.com/explodingcamera/padplus/wiki/Installing-Plugins)
-* Updating Plugins / Musiqpad
+* [Updating Musiqpad / Plugins](https://github.com/explodingcamera/padplus/wiki/Updating-Plugins---Musiqpad)
 
 ##Creating a Plugin
 * [Introduction](https://github.com/explodingcamera/padplus/wiki/Creating-a-Plugin)
