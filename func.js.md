@@ -1,11 +1,18 @@
 PadPlus uses [cheerio](https://github.com/cheeriojs/cheerio) to generate html.
-Your modifyHtml file needs to export a function that takes two arguments:
+Your func file needs to export a function that takes two arguments:
 
 ``````javascript
-module.exports = function ($, config) {
+const cheerio = require('cheerio');
+
+module.exports = function (args) {
+  var $ = args.$;
+  var config = args.config;
   $('body').append('Its working!');
   $('body').append("PadPlus Version: " + config.version);
-  return $;
+  return {
+    $: $,
+    config: config,
+  };
 };
 ```
 
