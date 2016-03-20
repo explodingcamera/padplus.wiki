@@ -12,3 +12,5 @@ var bar = function(){
 
 MP.foo = bar;//assign your custom method over the original.
 ```
+
+If you need access to anything specific, feel free to submit an issue or a pr.
