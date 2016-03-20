@@ -6,7 +6,7 @@
 ##Creating a Plugin
 * [Introduction](https://github.com/explodingcamera/padplus/wiki/Creating-a-Plugin)
 * [modifyHtml](https://github.com/explodingcamera/padplus/wiki/modifyHtml)
-* clientJS
+* [clientJs](https://github.com/explodingcamera/padplus/wiki/clientJS)
   * PadPlus frontend API
 * Publishing your Plugin
   * NPM
