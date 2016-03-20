@@ -14,5 +14,4 @@ module.exports = function (args) {
 };
 ```
 
-If you're done, you need to export $ so other plugins can modify the html too.
-Please don't use this to add `<script>`'s and `<link>`'s, there are clientJS and resources for that.
+Everything you modify in the config will be written to the padplus.config.js so you can add custom options in there.
