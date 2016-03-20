@@ -15,3 +15,5 @@ module.exports = function (args) {
 ```
 
 Everything you modify in the config will be written to the padplus.config.js so you can add custom options in there.
+
+If you want to change the musiqpad code, I recommend using regex to just modify the text in the js files. There are also plans to provide hooks for different events.
